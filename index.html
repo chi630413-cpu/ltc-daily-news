@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-Hant" data-font-scale="100">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>長照每日快訊｜政策、失智照護與輔具整理</title>
+  <style>
+    :root {
+      --bg: #f6f5f0;
+      --surface: #ffffff;
+      --surface-alt: #eef2ee;
+      --text: #18201c;
+      --muted: #4b5851;
+      --primary: #14532d;
+      --primary-text: #ffffff;
+      --border: #cbd5cf;
+      --focus: #0f766e;
+      --radius: 14px;
+    }
+    html[data-font-scale="100"] { font-size: 18px; }
+    html[data-font-scale="115"] { font-size: 20.7px; }
+    html[data-font-scale="130"] { font-size: 23.4px; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+      line-height: 1.7;
+    }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .container { max-width: 960px; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
+    header, .controls, .card, .empty {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+    }
+    header { padding: 1.25rem 1.4rem; margin-bottom: 1rem; }
+    .header-top { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: center; justify-content: space-between; }
+    h1 { margin: 0; font-size: 1.55rem; line-height: 1.3; color: var(--primary); }
+    .subtitle { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.95rem; }
+    .font-controls, .search-row, .tag-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+    .font-label { font-size: 0.9rem; color: var(--muted); }
+    button {
+      min-height: 44px; padding: 0.45rem 0.85rem; border-radius: 10px;
+      border: 1.5px solid var(--border); background: var(--surface); color: var(--text);
+      font: inherit; font-size: 0.92rem; font-weight: 600; cursor: pointer;
+    }
+    button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--primary-text); }
+    .meta-bar, .status-row {
+      margin-top: 0.85rem; padding-top: 0.85rem; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; font-size: 0.9rem; color: var(--muted);
+    }
+    .controls { padding: 1rem 1.25rem; margin-bottom: 1.25rem; display: grid; gap: 0.9rem; }
+    .search-input {
+      flex: 1 1 260px; min-height: 46px; padding: 0.55rem 0.9rem;
+      border: 1.5px solid var(--border); border-radius: 10px; font: inherit; font-size: 1rem;
+    }
+    .notice {
+      background: #fff7ed; border: 1.5px solid #fdba74; color: #7c2d12;
+      border-radius: var(--radius); padding: 0.85rem 1.1rem; font-size: 0.92rem; margin-bottom: 1.25rem;
+    }
+    .news-list { display: grid; gap: 1rem; }
+    .card { padding: 1.25rem 1.35rem; }
+    .card-meta { display: flex; flex-wrap: wrap; gap: 0.5rem 0.75rem; align-items: center; font-size: 0.88rem; color: var(--muted); margin-bottom: 0.5rem; }
+    .badge { padding: 0.15rem 0.6rem; border-radius: 999px; background: var(--surface-alt); color: var(--primary); font-weight: 700; border: 1px solid #b7cbbd; }
+    .card h2 { margin: 0 0 0.55rem; font-size: 1.22rem; line-height: 1.4; }
+    .summary-list { margin: 0 0 0.85rem; padding-left: 1.25rem; }
+    .impact-box { background: var(--surface-alt); border-left: 4px solid var(--primary); padding: 0.6rem 0.85rem; border-radius: 0 8px 8px 0; font-size: 0.95rem; margin-bottom: 0.9rem; }
+    .card-footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; font-size: 0.9rem; color: var(--muted); }
+    .source-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0.35rem 0.9rem; border-radius: 10px; background: var(--primary); color: var(--primary-text); text-decoration: none; font-weight: 700; }
+    .empty { padding: 2rem 1.25rem; text-align: center; color: var(--muted); border-style: dashed; }
+    footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: 0.88rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <div>
+          <h1>長照每日快訊</h1>
+          <p class="subtitle">為照顧者與中高齡讀者整理的每日政策、失智照護、喘息服務與輔具摘要</p>
+        </div>
+        <div class="font-controls" role="group" aria-label="字體大小切換">
+          <span class="font-label">字級：</span>
+          <button type="button" data-scale="100" aria-pressed="true">標準</button>
+          <button type="button" data-scale="115" aria-pressed="false">放大</button>
+          <button type="button" data-scale="130" aria-pressed="false">特大</button>
+        </div>
+      </div>
+      <div class="meta-bar">
+        <span>最後更新：<strong id="updated-at">載入中...</strong></span>
+        <span>資料筆數：<strong id="total-count">0</strong> 則</span>
+        <span>資料來源：<span id="source-mode">自動同步中</span></span>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="新聞搜尋與分類篩選">
+      <div class="search-row">
+        <label for="search-input" class="font-label">關鍵字</label>
+        <input id="search-input" class="search-input" type="search" placeholder="搜尋例如：1966、喘息、失智、輔具、交通接送" autocomplete="off" />
+        <button type="button" id="clear-btn">清除條件</button>
+      </div>
+      <div class="tag-row" id="tag-row" role="group" aria-label="分類標籤"></div>
+      <div class="status-row">
+        <span id="result-status">顯示 0 則新聞</span>
+        <span>提示：可先按「放大」或「特大」調整全站字級</span>
+      </div>
+    </section>
+
+    <div class="notice" role="note">
+      <strong>提醒：</strong>本頁摘要由自動化流程整理，補助額度、申請資格與服務據點請以衛福部 1966 或地方政府最新公告為準。
+    </div>
+
+    <main class="news-list" id="news-list" aria-live="polite"></main>
+
+    <footer>
+      <p>建置方式：GitHub Actions 定時更新 <code>data/news.json</code>，由 GitHub Pages 靜態發布；僅保留摘要與原文連結。</p>
+    </footer>
+  </div>
+
+  <script>
+    const FALLBACK_DATA = {
+      updated_at: "示範資料（尚未偵測到 data/news.json）",
+      items: [{
+        id: "demo-1",
+        title: "家屬如何善用喘息服務？申請前先確認這三件事",
+        published_at: "2026-12-23",
+        category: "喘息服務",
+        source: "長照資訊整理示範",
+        url: "https://1966.gov.tw/",
+        bullets: ["居家喘息與社區喘息可依家庭照顧者作息彈性搭配。", "安排長假或住院陪病前，建議提前聯繫照管專員確認額度。"],
+        caregiver_impact: "有助降低主要照顧者長期睡眠中斷與過勞風險。"
+      }]
+    };
+    const CATEGORIES = ["全部", "政策", "失智照護", "喘息服務", "輔具科技", "交通接送"];
+    const state = { items: [], category: "全部", query: "" };
+    const els = {
+      updatedAt: document.getElementById("updated-at"),
+      totalCount: document.getElementById("total-count"),
+      sourceMode: document.getElementById("source-mode"),
+      tagRow: document.getElementById("tag-row"),
+      searchInput: document.getElementById("search-input"),
+      clearBtn: document.getElementById("clear-btn"),
+      resultStatus: document.getElementById("result-status"),
+      newsList: document.getElementById("news-list"),
+      fontButtons: Array.from(document.querySelectorAll("[data-scale]"))
+    };
+    function applyFontScale(scale) {
+      const valid = ["100", "115", "130"].includes(scale) ? scale : "100";
+      document.documentElement.setAttribute("data-font-scale", valid);
+      try { localStorage.setItem("ltc_font_scale", valid); } catch (_) {}
+      els.fontButtons.forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.scale === valid)));
+    }
+    function renderTags() {
+      els.tagRow.innerHTML = "";
+      CATEGORIES.forEach((cat) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = cat;
+        btn.setAttribute("aria-pressed", String(state.category === cat));
+        btn.addEventListener("click", () => { state.category = cat; renderTags(); renderList(); });
+        els.tagRow.appendChild(btn);
+      });
+    }
+    function renderList() {
+      const q = state.query.trim().toLowerCase();
+      const filtered = state.items.filter((item) => {
+        const matchCat = state.category === "全部" || item.category === state.category;
+        if (!matchCat) return false;
+        if (!q) return true;
+        const hay = [item.title, item.category, item.source, item.caregiver_impact, ...(item.bullets || [])].join(" ").toLowerCase();
+        return hay.includes(q);
+      });
+      els.resultStatus.textContent = `顯示 ${filtered.length} / ${state.items.length} 則新聞`;
+      els.newsList.innerHTML = "";
+      if (!filtered.length) {
+        els.newsList.innerHTML = '<div class="empty">找不到符合條件的長照新聞，請嘗試其他關鍵字或切回「全部」。</div>';
+        return;
+      }
+      filtered.forEach((item) => {
+        const article = document.createElement("article");
+        article.className = "card";
+        article.innerHTML = `
+          <div class="card-meta">
+            <span class="badge">${item.category || "長照快訊"}</span>
+            <span>發布：${item.published_at || "未標明"}</span>
+            <span>來源：${item.source || "公開資訊"}</span>
+          </div>
+          <h2>${item.title || "未命名快訊"}</h2>
+          <ul class="summary-list">${(item.bullets || []).map((b) => `<li>${b}</li>`).join("")}</ul>
+          <div class="impact-box"><strong>對照顧者的影響：</strong>${item.caregiver_impact || "建議依家庭實際照護需求評估。"}</div>
+          <div class="card-footer">
+            <span>點擊查看完整報導</span>
+            <a class="source-link" href="${/^https?:\/\//i.test(item.url || "") ? item.url : "https://1966.gov.tw/"}" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+          </div>`;
+        els.newsList.appendChild(article);
+      });
+    }
+    async function loadNews() {
+      try {
+        const res = await fetch("./data/news.json", { cache: "no-store" });
+        if (!res.ok) throw new Error();
+        const data = await res.json();
+        state.items = Array.isArray(data.items) ? data.items : [];
+        els.updatedAt.textContent = data.updated_at || "已同步";
+        els.totalCount.textContent = String(state.items.length);
+        els.sourceMode.textContent = "data/news.json";
+      } catch (_) {
+        state.items = FALLBACK_DATA.items;
+        els.updatedAt.textContent = FALLBACK_DATA.updated_at;
+        els.totalCount.textContent = String(FALLBACK_DATA.items.length);
+        els.sourceMode.textContent = "內建示範資料";
+      }
+      renderList();
+    }
+    els.fontButtons.forEach((btn) => btn.addEventListener("click", () => applyFontScale(btn.dataset.scale)));
+    els.searchInput.addEventListener("input", (e) => { state.query = e.target.value; renderList(); });
+    els.clearBtn.addEventListener("click", () => {
+      state.query = ""; state.category = "全部"; els.searchInput.value = "";
+      renderTags(); renderList(); els.searchInput.focus();
+    });
+    let savedScale = "100";
+    try { savedScale = localStorage.getItem("ltc_font_scale") || "100"; } catch (_) {}
+    applyFontScale(savedScale);
+    renderTags();
+    loadNews();
+  </script>
+</body>
+</html>
