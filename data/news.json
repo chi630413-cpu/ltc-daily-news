@@ -144,6 +144,41 @@
         "免等專員評估！衛福部明年推試辦計畫「醫師意見書」直接導入長照資源 &nbsp;&nbsp; UDN"
       ],
       "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
-    }
-  ]
+    },
+  {
+    "id": "manual-respite-1",
+    "title": "長照喘息服務補充說明（示範摘要）",
+    "published_at": "Wed, 23 Dec 2026",
+    "category": "喘息服務",
+    "source": "衛福部 1966 長照專線",
+    "url": "https://1966.gov.tw/",
+    "bullets": [
+      "提供居家喘息、社區喘息或機構喘息等彈性支持，減輕照顧者負荷"
+    ],
+    "caregiver_impact": "建議比對家庭照顧需求與 1966 最新公告。"
+  },
+  {
+    "id": "manual-assistive-1",
+    "title": "長照輔具與居家無障礙補助重點（示範摘要）",
+    "published_at": "Wed, 23 Dec 2026",
+    "category": "輔具科技",
+    "source": "衛福部 1966 長照專線",
+    "url": "https://1966.gov.tw/",
+    "bullets": [
+      "依失能等級評估後可申請輔具購置、租賃與居家無障礙改善"
+    ],
+    "caregiver_impact": "建議先由輔具中心評估後再購買，以免影響補助資格。"
+  },
+  {
+    "id": "manual-transport-1",
+    "title": "長照交通接送服務提醒（示範摘要）",
+    "published_at": "Wed, 23 Dec 2026",
+    "category": "交通接送",
+    "source": "衛福部 1966 長照專線",
+    "url": "https://1966.gov.tw/",
+    "bullets": [
+      "協助往返醫療院所或日間照顧中心，預約方式與自付比例依縣市規定"
+    ],
+    "caregiver_impact": "建議提前向特約單位確認路線與預約時段。"
+  }]
 }
