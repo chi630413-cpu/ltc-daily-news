@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 14:06 (UTC+8)",
+  "updated_at": "2027-01-02 13:36 (UTC+8)",
   "items": [
     {
       "id": "rss-1",
@@ -15,18 +15,6 @@
     },
     {
       "id": "rss-2",
-      "title": "衛福部公布長照機構違規裁處 台中市40筆最多 - 公視新聞",
-      "published_at": "Thu, 31 Dec 2026",
-      "category": "政策",
-      "source": "Google 新聞・長照",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqeWg2LVF4QlJ5Y091c0htbDVpbUczY09NSmgyd19KaDh4elZtZ3BodU9wRWJQRkJjUDFLMFZGYmJQTVNwLXRKRFpIUGdRMEE?oc=5",
-      "bullets": [
-        "衛福部公布長照機構違規裁處 台中市40筆最多 &nbsp;&nbsp; 公視新聞"
-      ],
-      "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
-    },
-    {
-      "id": "rss-3",
       "title": "【公告】115年高雄市失智友善溫馨小故事徵選獲獎名單 - 高雄市政府衛生局",
       "published_at": "Wed, 30 Dec 2026",
       "category": "失智照護",
@@ -38,19 +26,43 @@
       "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
     },
     {
-      "id": "rss-4",
-      "title": "悲喜交加的長照危機——寫給自己的2027年 - vocus.cc",
+      "id": "rss-3",
+      "title": "臺南響應國際失智症月，失智症及早診斷，善用1966讓照護不孤單！ - 臺南市政府衛生局",
       "published_at": "Thu, 31 Dec 2026",
+      "category": "失智照護",
+      "source": "Google 新聞・長照",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNMkVSX3VwQVhhX1d2bkNtV0hWWXZqMWdfTjlNdzJ4RHRUWk1pcnNVaDNzenB6SXhWb1hoSjdWYUM3cUdkdzFqQ1kwdENMY19Ra00tWEN2Yzk1eHNCVktoRDNuczdyUmZabjhRdUlfbENnYUpaZC1CcEloVUZYaHF2dVRaUXRPa2hZTC0xeEF0MTZmcy04UXNZc3RBazVaU3l3allRY0hzTVIzeGdDS2hpb3piWllQaGdZdVk5aUpSeENad1dwSk9fRDk2cFVWVUQ0c3JNYjFVQXBXQkJzajg3YXFlVHcteXQtQmxFazlfTlhybWFTR0NJWGJvNm90RWU1T2FxOVRZMG9XNGw2a1dYX0s0c1cybWMwSjc0Nzk4WFRGbjJwaEp5V0w3MGRPd1hIekFTTkxWYkJ0eS0yQ0MwTw?oc=5",
+      "bullets": [
+        "臺南響應國際失智症月，失智症及早診斷，善用1966讓照護不孤單！ &nbsp;&nbsp; 臺南市政府衛生局"
+      ],
+      "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
+    },
+    {
+      "id": "rss-4",
+      "title": "李建榮：長照評鑑鬆綁 把時間還給照護專業 - 中國評論新聞",
+      "published_at": "Fri, 01 Jan 2027",
       "category": "政策",
       "source": "Google 新聞・長照",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fQ1F2eW5Edm1Wd1BhQkxGQnBpXzh3TDZxT1BscktnNVdUOFZrRmVNd01QNkNOSHhQdUZ6cFR5alQ2T2gtdUlEYm1zbXZlS1MtT0VhY3NDc0VRc1dMQnfSAWNBVV95cUxPWU5YNW83OHN3VmJhSVlOOVA5b0Ffb3RzODNqLTgyS0hrTEtGU1ZIcF9sb0FjRlY0Y0J2OHk4OHFkcEZMZjQ2RTFNRF92NHItWllNQUZ1VEN5bFBvZnhUMEQ0bGM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIai1Yd3RQdmoxeFNWX29SbjRXVFRPWGZrYTFvNXRtMHJaMnlCLXNtekpjSTZJcktneHZiVTU4Z0ZFTl9haWJzTDdVcnVBd1pqZnRPelJwLUdMSzlvVXByM3hB?oc=5",
       "bullets": [
-        "悲喜交加的長照危機——寫給自己的2027年 &nbsp;&nbsp; vocus.cc"
+        "李建榮：長照評鑑鬆綁 把時間還給照護專業 &nbsp;&nbsp; 中國評論新聞"
       ],
       "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
     },
     {
       "id": "rss-5",
+      "title": "失智長輩總說「你們把我的錢拿走了」！醫教正確回應方式 別急著反駁 - Yahoo新聞",
+      "published_at": "Sat, 02 Jan 2027",
+      "category": "失智照護",
+      "source": "Google 新聞・長照",
+      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOeUs5V1l0UDBXTkpENjFfdXZiRUE4WHk4NHdLaDF0cEViMEUzZXpPakYtd2h3Wmp6ZDJEaFhWa29Od3lsV1dnOHJ0VkZSRU40dHUwQXNTcXlSSm43Z3YycUlNamhkb3hUN0ZLVDZjX2VNSzlGd295UGVmQ2pySUMyckh5ajZpOS1rYjBPdlVtX010QzVWc05nZkZIQ3ptNkVFa0dEYWp5clNLWVJWM1JrUTZveEpuc19oR1E4RXRhd2RZOGZwSHdndTBuMm1lbVNtX3pjaFhCNVE4Wl9BN3VZMDhMU0VzalIyZWMwWEJ1TmpxdWpiUTBTZks0eThldHJsaFpVcDk3azRFeWVLNE1ZY01oMThEelhCU0dKREd2WVVhMUQ0Y0UtaU1uYVNPRGpKbGJ1MUpZX2tNS2pSWExPQThwQnZvcm5idDd3U1diQml0OERmYjFnQmFhdlc3eWtWYmVfQkxWQmYyRThLRDFzUU9BcURVOHlueXd1SW02M1VBM1BxbzlxNll3d0Z5OXdCa1RBRE5mZ0owMjNSMEdqM0lTMGIwSGM?oc=5",
+      "bullets": [
+        "失智長輩總說「你們把我的錢拿走了」！醫教正確回應方式 別急著反駁 &nbsp;&nbsp; Yahoo新聞"
+      ],
+      "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
+    },
+    {
+      "id": "rss-6",
       "title": "政策溝通文宣：「失智症防治照護政策綱領暨行動方案3.0」 - 勞動部勞動力發展署全球資訊網",
       "published_at": "Tue, 29 Dec 2026",
       "category": "失智照護",
@@ -58,18 +70,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEeHZJZGZxUTlVSW1uSHJ1T3hqNGFkbzJPRmZobHZSZFE1YkxkVnBGTXJyYUVNSVRjUVJRRmRtQ19KSzkxeTVScXdpMFd2WFBCQjlidlRlLUp2b1AzQ3pWOXVfZkc4akVFTXBDUFRsbHYtdw?oc=5",
       "bullets": [
         "政策溝通文宣：「失智症防治照護政策綱領暨行動方案3.0」 &nbsp;&nbsp; 勞動部勞動力發展署全球資訊網"
-      ],
-      "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
-    },
-    {
-      "id": "rss-6",
-      "title": "妻子失智後，換他守在身旁！前監察院長王建煊不喊苦，珍惜還能付出的時光 - 康健雜誌",
-      "published_at": "Thu, 31 Dec 2026",
-      "category": "失智照護",
-      "source": "Google 新聞・長照",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zT1dEWExMeXlrZV82aERXak05Z3R1ZXVjM2F0ajNXTHplOEVVUXY1ZTM0akRvYWkzOE9icVhCU3c0dWdNX1UxLUpFa21pSVFVTmlFbXFpVWI?oc=5",
-      "bullets": [
-        "妻子失智後，換他守在身旁！前監察院長王建煊不喊苦，珍惜還能付出的時光 &nbsp;&nbsp; 康健雜誌"
       ],
       "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
     },
@@ -87,61 +87,61 @@
     },
     {
       "id": "rss-8",
-      "title": "吳敦義失智退化如3歲兒，叫不出妻名！妻曝照護心情：7年前就有跡象 - 造咖",
-      "published_at": "Fri, 01 Jan 2027",
+      "title": "英義務教育多讀一年 美跨校研究：失智確診率降 0.88 個百分點 - LIFE 生活網",
+      "published_at": "Sat, 02 Jan 2027",
       "category": "失智照護",
       "source": "Google 新聞・長照",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HdnZoOERtdWREdjFDeDFxQ05HelBVT3ZIbVBWXzhqcGxhLXN4OFdNTXMwMVp2dHVIVFBCWW45SXdVbTdUbFNzaE80U0hqdlVkMzZN?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPc0xLdnVCalhkNlEyRzBIX2N5QUFpRWpjcDdMMzN6dGtMQzM3OWJndGxDUTh5V2hHLWY4bE1hWUNQZzRSWGJ6bmpRbkRXYmpibXJRM2paNUQzZXRTYWlxTFlXV0lmTklqUHo2WE5ZVjVTaU4za3RPT2JwNDR5QzhxWWs0RDhwdjc3aHFBRGgwTjd4WFpKcm9kNHBOb2FQQ2tobUV3LU53aGpKLXlOS3UxSUZMMERLMHl6NUkxWDRYVDc5QXkzc2llMEl5ODg3TEh1OUlVTVVIMjVxMzQtZHdTU195SVp0b3FRZEkzeXkxRHJQOENmRkZpUXBheDV2NUg3T0NOSmxSYnB3cmNfZmpXNEMwQ3VNSVZKdGlQVVNxM0JCUW5JMC1hZzhzdXU5UFRhVXd4OTVUSGx4VmJWSHREbkc1WTNSVWZvYnpaZzhzaFRQbHhLeWZiRjBnNzEySFNJV3praA?oc=5",
       "bullets": [
-        "吳敦義失智退化如3歲兒，叫不出妻名！妻曝照護心情：7年前就有跡象 &nbsp;&nbsp; 造咖"
+        "英義務教育多讀一年 美跨校研究：失智確診率降 0.88 個百分點 &nbsp;&nbsp; LIFE 生活網"
       ],
       "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
     },
     {
       "id": "rss-9",
-      "title": "英國諾福克郡逾三分之一失智長者未確診 近6,700人恐失早期治療契機 - LIFE 生活網",
-      "published_at": "Fri, 01 Jan 2027",
-      "category": "失智照護",
+      "title": "衛福部公布長照機構違規裁處 台中市40筆最多 - 公視新聞",
+      "published_at": "Thu, 31 Dec 2026",
+      "category": "政策",
       "source": "Google 新聞・長照",
-      "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxONE9PRVFzQTJkT0REVHp2ZmptV1VESDY4R0RQVVUzbTdRVnpFNzZHeU5GRUY0RDBWdUlWbVI0RWJzZWtiN0dhR3plZkhNV0JjRHdTR1E0UDZoRmZXNXQ5R1RVWWFGNmFHM1EzMnNyUlJvMXM0M3dXeDJjWllPaW1fbE5sS2tXTVFiWmMxVGdkU0N3WU1UQTRPOVhJbHBjWmhnc0xaZm5jMmZIRmlSM0hqY0JnXzNyb3lBTDNKa1A0VVJEczhhOERGWl95UHJ0LWdRdlpzc09BTHRXR01TdFVmOWxXZUZGUlRKWk14aGJBX1NmSk9vSHhFYldUVFNHZW5yYUozTzRHVk5xc0VMc25WSDJJR0dKWDV6eWN3NUthZUhGV2N6S2tDVmtfUGYya3VqdGVydDNCVmhvMzJ6ZkxpM1BxQmp4WEk4RlFhbFc0b2FIRDUwcFpPY1YtajVlX0V1Nmw5ZnBvT3d3NDRjYXBmUE9BTDlBalhPWGc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqeWg2LVF4QlJ5Y091c0htbDVpbUczY09NSmgyd19KaDh4elZtZ3BodU9wRWJQRkJjUDFLMFZGYmJQTVNwLXRKRFpIUGdRMEE?oc=5",
       "bullets": [
-        "英國諾福克郡逾三分之一失智長者未確診 近6,700人恐失早期治療契機 &nbsp;&nbsp; LIFE 生活網"
+        "衛福部公布長照機構違規裁處 台中市40筆最多 &nbsp;&nbsp; 公視新聞"
       ],
       "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
     },
     {
       "id": "rss-10",
-      "title": "宜蘭美食｜阿娘給的蒜味肉羹：1966年創立一甲子老店，在地必吃排隊小吃- SayDigi - SayDigi | 點子生活",
+      "title": "長照悲劇行凶者 逾7成是男性 - 中時新聞網",
       "published_at": "Fri, 01 Jan 2027",
       "category": "政策",
       "source": "Google 新聞・長照",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55ZklDTklabHptUGRicFdRVGJaV25XeDBvZ2NrTGttU1dFWkVTZnduU0szbVdSYW1HdEtsN1hkQktzNXRIRHNfVXM5bWdUdUQ0UFZ1aUVrQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zUWZHTVUxaE1MQVdBbzZWRWsxaUUxbHFubVQwLXVaRDJZYmxJRXFuMVI4YjNjZ0NwT2JMdnZyOVRrYnBGQVJHbEk1U0VaV3N0aXpQRElGNHVnZ3lZWGpraXpoUjRNRXVqWGkw?oc=5",
       "bullets": [
-        "宜蘭美食｜阿娘給的蒜味肉羹：1966年創立一甲子老店，在地必吃排隊小吃- SayDigi &nbsp;&nbsp; SayDigi | 點子生活"
+        "長照悲劇行凶者 逾7成是男性 &nbsp;&nbsp; 中時新聞網"
       ],
       "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
     },
     {
       "id": "rss-11",
-      "title": "南投偏鄉長輩就醫，家屬不必先載去評估：長照專員到府怎麼申請？ - migrant.tw",
-      "published_at": "Wed, 30 Dec 2026",
+      "title": "【歷史上的今天】1966/1/2 萬里姻緣一「線」牽唐寶雲和戚維義越洋訂婚| 生活 - 聯合影音",
+      "published_at": "Sat, 02 Jan 2027",
       "category": "政策",
       "source": "Google 新聞・長照",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tbzduSF9CTUhPOHJ1TDN2R1lZeURwclo2eWp3U0Z6SU1DN0s3Vk5ScENFWkNFZTh0ZmlkQzhJSEtnRUxwZFN1MA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE51akJ3MElnUWk5QXFBbEQ0Q0Fyd2tpU3RSVGtlcENLY3ZFMW1NSXFQYnRnazFaNHpxZjl4TkZaeFBIaFNhazRDUWNn?oc=5",
       "bullets": [
-        "南投偏鄉長輩就醫，家屬不必先載去評估：長照專員到府怎麼申請？ &nbsp;&nbsp; migrant.tw"
+        "【歷史上的今天】1966/1/2 萬里姻緣一「線」牽唐寶雲和戚維義越洋訂婚| 生活 &nbsp;&nbsp; 聯合影音"
       ],
       "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
     },
     {
       "id": "rss-12",
-      "title": "院區評鑑獲肯定！樂活新營長照住宿式機構116年元旦起開放〈機構喘息服務〉 - 新媒體經紀人",
-      "published_at": "Thu, 31 Dec 2026",
-      "category": "喘息服務",
+      "title": "【宣導】失智症相關電子圖卡 - 臺北市政府全球資訊網",
+      "published_at": "Wed, 30 Dec 2026",
+      "category": "失智照護",
       "source": "Google 新聞・長照",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BLVRTXzA0UGV4a28yb0hsT09BSFVjX1QwU0RBNnc4V1I4MjVEeWlWZG5mNUtjdkhQeFdGaFVWMEVRR1BfbVB5dkZqN01Ca0QyUVhMZWdlRTd6eG4wcVR0bEpB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRl9ka284aXNPRDJBdDV1Z2lSNWI5ang0SFRIbjM1Qzh0M3JlRU55V2JkajZnaTkwS01IT2lzbm4tX3Zzc3h5ZW5XUjJxNHczd2J5aEdqaTZvNERnUU91SFhMQTJtVWlxZFpSSHQ1aS1kRHdaSDBHbEFEb1lEOG9zTHRybHBTX19LMzBtSHRvUFhsTExUZDRSbHdGUHdoU2JY?oc=5",
       "bullets": [
-        "院區評鑑獲肯定！樂活新營長照住宿式機構116年元旦起開放〈機構喘息服務〉 &nbsp;&nbsp; 新媒體經紀人"
+        "【宣導】失智症相關電子圖卡 &nbsp;&nbsp; 臺北市政府全球資訊網"
       ],
       "caregiver_impact": "建議比對家庭照護需求與 1966 最新公告。"
     }
